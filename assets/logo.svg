@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1471">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#170812"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<circle cx="120" cy="96" r="58" fill="none" stroke="#3b1226" stroke-width="14"/>
+<path d="M120 38 A58 58 0 1 1 74 132" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round"/>
+<path d="M120 62 L130 88 L157 88 L135 104 L143 131 L120 115 L97 131 L105 104 L83 88 L110 88 Z" fill="url(#g)"/>
+<circle cx="52" cy="52" r="4" fill="#f9a8d4"/><circle cx="192" cy="66" r="3" fill="#f9a8d4"/><circle cx="178" cy="150" r="4" fill="#e879f9"/>
+<text x="120" y="205" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#fdf2f8">ARA 1471</text>
+</svg>
